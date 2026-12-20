@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment3</title>
+</head>
+<body>
+    <table border="solid">
+        <caption>Student Information</caption>
+        <tr>
+            <th rowspan="6">Info</th>
+            <th rowspan="2">Name</th>
+            <th colspan="2">Address</th>
+        </tr>
+        <tr>
+            <th>City</th>
+            <th>House</th>
+        </tr>
+        <tr>
+            <td>A</td>
+            <td>Delhi</td>
+            <td>1</td>
+        </tr>
+        <tr>
+            <td>B</td>
+            <td>Mumbai</td>
+            <td>2</td>
+        </tr>
+        <tr>
+            <td>C</td>
+            <td>Kolkata</td>
+            <td>3</td>
+        </tr>
+        <tr>
+            <td>D</td>
+            <td>Pune</td>
+            <td>4</td>
+        </tr>
+    </table>
+    <hr>
+    <form action="/action">
+        <div>
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name">
+        </div>
+        <div>
+           Sex:
+            <input type="radio" id="male" name="gender" value="Male">
+            <label for="male">Male</label>
+            <input type="radio" id="female" name="gender" value="Female">
+            <label for="female">Female</label>
+        </div>
+        <div>
+            <label for="country">Country:</label>
+            <select name="country" id="country">
+                <option value="">Select an option</option>
+                <option value="india">India</option>
+                <option value="india">China</option>
+                <option value="india">Russia</option>
+                <option value="india">Srilanka</option>
+                <option value="india">Nepal</option>
+                <option value="india">Bhutan</option>
+            </select>
+        </div>
+        <div>
+            <label for="">Message:</label>
+            <div>
+                <textarea name="feedback" id="feedback" placeholder=""></textarea>
+            </div>
+        </div>
+        <div>
+            <input type="checkbox" name="subscribe" id="sub">
+            <label for="sub">Subscribe?</label>
+        </div>
+        <div>
+            <button type="submit">Submit</button>
+        </div>
+    </form>
+    <hr>
+    <h1>Feedback Form</h1>
+    <form action="/action">
+        <div>
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" placeholder="Write your name">
+        </div>
+        <div>
+            <label for="email">Name:</label>
+            <input type="email" id="email" name="email" placeholder="Write your email">
+        </div>
+        <div>
+            <label for="feedback">Message:</label>
+            <div>
+                <textarea name="feedback" id="feedback"></textarea>
+            </div>
+        </div>
+        <div>
+        Rate us our of 5:
+            <div>
+                <input type="radio" name="rating" id="one" value="1">
+                <label for="rate">1</label>
+            </div>
+            <div>
+                <input type="radio" name="rating" id="two" value="2">
+                <label for="rate">2</label>
+            </div>
+            <div>
+                <input type="radio" name="rating" id="three" value="3">
+                <label for="rate">3</label>
+            </div>
+            <div>
+                <input type="radio" name="rating" id="four" value="4">
+                <label for="rate">4</label>
+            </div>
+            <div>
+                <input type="radio" name="rating" id="five" value5>
+                <label for="rate">5</label>
+            </div>
+        </div>
+        <div>
+            <button type="submit">Send your message!</button>
+        </div>
+    </form>
+    
+</body>
+</html>

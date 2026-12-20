@@ -1,0 +1,25 @@
+h2{
+    color: red;
+}
+span{
+    color: brown;
+}
+.card{
+    height: 550px;
+    width: 400px;
+    display: inline-block;
+    border: 2px solid black;
+    border-radius: 15px;
+    margin: 5px 150px;
+    padding: 5px 10px;
+
+}
+img{
+    height: 250px;
+    width: 400px;
+    border-radius: 20px;
+}
+h4{
+    color: blue;
+    text-align: end;
+}

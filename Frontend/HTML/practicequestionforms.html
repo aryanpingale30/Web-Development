@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Registration Form</h1>
+    <form action="/action">
+        <div><input type="text" id="fn" name="firstname" placeholder="First name">
+        <input type="text" id="ln" name="lastname" placeholder="Last name"></div>
+       
+        
+        <div>
+            <label for="gen">Please select gender:</label>
+            <select name="gender" id="gen">
+                <option value="male">Male</option>
+                <option value="female">Female</option>
+                <option value="others">Others</option>
+            </select>
+        </div>
+        <div>
+            <label for="agree">Do you agree to all terms of service?</label>
+            <input type="checkbox" name="agreement" id="agree">
+            <label for="agree">Yes,I agree</label>
+        </div>
+        <button type="submit">Register</button>
+    </form>
+</body>
+</html>

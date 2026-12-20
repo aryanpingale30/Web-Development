@@ -1,0 +1,35 @@
+div{
+    height: 200px;
+    width: 400px;
+    background-color: pink;
+    /* border-width: 5px;
+    border-style: solid;
+    border-color: black; */
+    /* border-left: 10px dashed green; */
+    border: 5px solid black;
+    /* border-top-left-radius: 50px;
+    border-bottom-right-radius: 50px; */
+    border-radius: 10px;
+    /* margin: 10px 20px 30px; */
+    margin: 30px;
+   
+
+}
+h1{
+     /* border-width: 2px;
+     border-style: dotted;
+     border-color: red; */
+     /* SHORTHAND FOR BORDER  */
+     border: 2px double red;
+}
+button{
+    border: 2px solid black;
+    border-radius: 10px;
+    background-color: yellow;
+    /* padding-left: 25px;
+    padding-right: 25px; */
+    /* padding: 25px; */
+    /* padding: 30px 30px; */
+    /* padding: 30px 20px 60px; */
+    padding: 10px 20px 30px 40px;
+}

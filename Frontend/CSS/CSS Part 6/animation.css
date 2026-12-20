@@ -1,0 +1,38 @@
+.box{
+    height: 100px;
+    width: 300px;
+    /* background-color: orange; 
+    animation-name: coloranimate;
+    animation-duration: 2s;
+    animation-timing-function:ease-in;
+    animation-delay: 0s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate; */
+    animation: coloranimate 4s ease 0s 6 alternate;
+}
+
+@keyframes fontanimation{
+    from{
+        font-size: 20px;
+    }
+    to{
+        font-size: 40px;
+    }
+}
+@keyframes coloranimate{
+    0%{
+        background-color: orange;
+        width: 30px;
+
+    }
+    50%{
+        background-color: yellow;
+        width: 100px;
+        border-radius: 15px;
+        box-shadow: 2px 2px 8px black;
+    }
+    100%{
+        background-color: red;
+        width: 300px;
+    }
+}

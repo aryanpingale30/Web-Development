@@ -1,0 +1,19 @@
+#outline{
+    display: flex;
+    height: 50px;
+    width: 900px;
+    border: 2px solid aqua;
+    background-color: pink;
+    flex-direction:row;
+    justify-content: flex-start;
+    align-items: center;
+    border-radius: 10px;
+}
+#outline div{
+    height: 50px;
+    width: 80px;
+    font-size: 24px;
+    text-align: center;
+    line-height: 50px; 
+    margin-left: 5px;
+}
