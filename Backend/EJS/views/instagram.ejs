@@ -1,0 +1,21 @@
+<%- include("includes/head.ejs");%> // this is subtemplate ,use to include repeated part in templates
+<body>
+    <h2><%= data.name  %></h2>
+    <button>Follor</button>
+    <button>Message</button>
+    <p>
+        Followers:<%= data.followers  %> &nbsp;
+        Following:<%= data.following %>
+    </p>
+    <hr>
+    <% for(let user of data.posts){ %>
+        <img src="<%=user.image%>" alt="<%=user.name%>">
+    <p>
+        Likes:<%= user.likes  %> &nbsp;
+        Commets:<%= user.comments %>
+    </p>
+
+    <% } %>
+    <script src="/app.js"></script>
+</body>
+</html>
