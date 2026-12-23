@@ -41,13 +41,19 @@ app.listen(port,()=>{
 // })
 
 // Path Parameters
-app.get("/",(req,res)=>{
-    res.send("You have reqested route path");
-})
-app.get("/:username/:id",(req,res)=>{
-    // console.log(req.params);
-    let {username,id}=req.params;
-    let code=`<h1>Welcome to the page of @${username}</h1>`;
-    res.send(code);
-})
+// app.get("/",(req,res)=>{
+//     res.send("You have reqested route path");
+// })
+// app.get("/:username/:id",(req,res)=>{
+//     // console.log(req.params);
+//     let {username,id}=req.params;
+//     let code=`<h1>Welcome to the page of @${username}</h1>`;
+//     res.send(code);
+// })
 
+// Query Strings
+app.get("/search",(req,res)=>{
+    console.log(req.query);
+    let { query }=req.query;
+    res.send(`Search for query ${query}`);
+})
